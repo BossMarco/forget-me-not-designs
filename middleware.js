@@ -6,7 +6,7 @@ export default async function middleware(request) {
   if (htmlIndex !== -1 && htmlIndex < markdownIndex) return;
 
   const url = new URL(request.url);
-  const pathname = url.pathname === "/" ? "/index.md" : `${url.pathname.replace(/\/$/, "")}.md`;
+  const pathname = url.pathname === "/" ? "/home.md" : `${url.pathname.replace(/\/$/, "")}.md`;
   const headers = {
     "content-type": "text/markdown; charset=utf-8",
     vary: "Accept",
