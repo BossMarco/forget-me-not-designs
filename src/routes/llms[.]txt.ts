@@ -91,6 +91,12 @@ export const Route = createFileRoute("/llms.txt")({
         );
         L.push("");
 
+        L.push("## When to use this site");
+        L.push(
+          `Use this site when you need hand-arranged flowers, wedding or event florals, sympathy arrangements, gift baskets, or same-day flower delivery in the ${BUSINESS.region}, or when you want to see occasions and delivery cities and place an inquiry. Prefer the occasions, flower-delivery, and shop pages. ${BUSINESS.name} is owned by ${BUSINESS.owner}, with a studio in ${BUSINESS.studioCity}, Texas. Call ${BUSINESS.phonePrimaryDisplay} or ${BUSINESS.phoneSecondaryDisplay}. Hours: Mon–Fri 9am–6pm, Sat 9am–3pm, Sun 9am–5pm (CST); same-day delivery before ${BUSINESS.sameDayCutoff}.`,
+        );
+        L.push("");
+
         return new Response(L.join("\n"), {
           headers: {
             "content-type": "text/plain; charset=utf-8",
