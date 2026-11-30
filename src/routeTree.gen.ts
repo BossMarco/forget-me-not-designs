@@ -9,66 +9,31 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as SitemapOccasions2DotxmlRouteImport } from './routes/sitemap-occasions-2[.]xml'
-import { Route as SitemapOccasions1DotxmlRouteImport } from './routes/sitemap-occasions-1[.]xml'
-import { Route as SitemapCoreDotxmlRouteImport } from './routes/sitemap-core[.]xml'
-import { Route as SitemapCitiesDotxmlRouteImport } from './routes/sitemap-cities[.]xml'
-import { Route as ShopRouteImport } from './routes/shop'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
-import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ShopIndexRouteImport } from './routes/shop.index'
-import { Route as OccasionsIndexRouteImport } from './routes/occasions.index'
-import { Route as FlowerDeliveryIndexRouteImport } from './routes/flower-delivery.index'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as ShopCategoryRouteImport } from './routes/shop.$category'
-import { Route as OccasionsOccasionRouteImport } from './routes/occasions.$occasion'
-import { Route as FlowerDeliveryCityRouteImport } from './routes/flower-delivery.$city'
-import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
+import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ShopRouteImport } from './routes/shop'
+import { Route as SitemapCitiesDotxmlRouteImport } from './routes/sitemap-cities[.]xml'
+import { Route as SitemapCoreDotxmlRouteImport } from './routes/sitemap-core[.]xml'
+import { Route as SitemapOccasions1DotxmlRouteImport } from './routes/sitemap-occasions-1[.]xml'
+import { Route as SitemapOccasions2DotxmlRouteImport } from './routes/sitemap-occasions-2[.]xml'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ApiLeadRouteImport } from './routes/api.lead'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as FlowerDeliveryIndexRouteImport } from './routes/flower-delivery.index'
+import { Route as FlowerDeliveryCityRouteImport } from './routes/flower-delivery.$city'
+import { Route as OccasionsIndexRouteImport } from './routes/occasions.index'
+import { Route as OccasionsOccasionRouteImport } from './routes/occasions.$occasion'
+import { Route as ShopIndexRouteImport } from './routes/shop.index'
+import { Route as ShopCategoryRouteImport } from './routes/shop.$category'
 import { Route as FlowerDeliveryCityIndexRouteImport } from './routes/flower-delivery.$city.index'
 import { Route as FlowerDeliveryCityOccasionRouteImport } from './routes/flower-delivery.$city.$occasion'
 
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapOccasions2DotxmlRoute = SitemapOccasions2DotxmlRouteImport.update({
-  id: '/sitemap-occasions-2.xml',
-  path: '/sitemap-occasions-2.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapOccasions1DotxmlRoute = SitemapOccasions1DotxmlRouteImport.update({
-  id: '/sitemap-occasions-1.xml',
-  path: '/sitemap-occasions-1.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapCoreDotxmlRoute = SitemapCoreDotxmlRouteImport.update({
-  id: '/sitemap-core.xml',
-  path: '/sitemap-core.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapCitiesDotxmlRoute = SitemapCitiesDotxmlRouteImport.update({
-  id: '/sitemap-cities.xml',
-  path: '/sitemap-cities.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ShopRoute = ShopRouteImport.update({
-  id: '/shop',
-  path: '/shop',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
-  id: '/llms.txt',
-  path: '/llms.txt',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
@@ -76,24 +41,49 @@ const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
   path: '/llms-full.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
+  id: '/llms.txt',
+  path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ShopIndexRoute = ShopIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ShopRoute,
-} as any)
-const OccasionsIndexRoute = OccasionsIndexRouteImport.update({
-  id: '/occasions/',
-  path: '/occasions/',
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FlowerDeliveryIndexRoute = FlowerDeliveryIndexRouteImport.update({
-  id: '/flower-delivery/',
-  path: '/flower-delivery/',
+const ShopRoute = ShopRouteImport.update({
+  id: '/shop',
+  path: '/shop',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapCitiesDotxmlRoute = SitemapCitiesDotxmlRouteImport.update({
+  id: '/sitemap-cities.xml',
+  path: '/sitemap-cities.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapCoreDotxmlRoute = SitemapCoreDotxmlRouteImport.update({
+  id: '/sitemap-core.xml',
+  path: '/sitemap-core.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapOccasions1DotxmlRoute = SitemapOccasions1DotxmlRouteImport.update({
+  id: '/sitemap-occasions-1.xml',
+  path: '/sitemap-occasions-1.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapOccasions2DotxmlRoute = SitemapOccasions2DotxmlRouteImport.update({
+  id: '/sitemap-occasions-2.xml',
+  path: '/sitemap-occasions-2.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiLeadRoute = ApiLeadRouteImport.update({
+  id: '/api/lead',
+  path: '/api/lead',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -101,14 +91,14 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
   path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ShopCategoryRoute = ShopCategoryRouteImport.update({
-  id: '/$category',
-  path: '/$category',
-  getParentRoute: () => ShopRoute,
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const OccasionsOccasionRoute = OccasionsOccasionRouteImport.update({
-  id: '/occasions/$occasion',
-  path: '/occasions/$occasion',
+const FlowerDeliveryIndexRoute = FlowerDeliveryIndexRouteImport.update({
+  id: '/flower-delivery/',
+  path: '/flower-delivery/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FlowerDeliveryCityRoute = FlowerDeliveryCityRouteImport.update({
@@ -116,15 +106,25 @@ const FlowerDeliveryCityRoute = FlowerDeliveryCityRouteImport.update({
   path: '/flower-delivery/$city',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/blog/$slug',
-  path: '/blog/$slug',
+const OccasionsIndexRoute = OccasionsIndexRouteImport.update({
+  id: '/occasions/',
+  path: '/occasions/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiLeadRoute = ApiLeadRouteImport.update({
-  id: '/api/lead',
-  path: '/api/lead',
+const OccasionsOccasionRoute = OccasionsOccasionRouteImport.update({
+  id: '/occasions/$occasion',
+  path: '/occasions/$occasion',
   getParentRoute: () => rootRouteImport,
+} as any)
+const ShopIndexRoute = ShopIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ShopRoute,
+} as any)
+const ShopCategoryRoute = ShopCategoryRouteImport.update({
+  id: '/$category',
+  path: '/$category',
+  getParentRoute: () => ShopRoute,
 } as any)
 const FlowerDeliveryCityIndexRoute = FlowerDeliveryCityIndexRouteImport.update({
   id: '/',
@@ -298,60 +298,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap-occasions-2.xml': {
-      id: '/sitemap-occasions-2.xml'
-      path: '/sitemap-occasions-2.xml'
-      fullPath: '/sitemap-occasions-2.xml'
-      preLoaderRoute: typeof SitemapOccasions2DotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap-occasions-1.xml': {
-      id: '/sitemap-occasions-1.xml'
-      path: '/sitemap-occasions-1.xml'
-      fullPath: '/sitemap-occasions-1.xml'
-      preLoaderRoute: typeof SitemapOccasions1DotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap-core.xml': {
-      id: '/sitemap-core.xml'
-      path: '/sitemap-core.xml'
-      fullPath: '/sitemap-core.xml'
-      preLoaderRoute: typeof SitemapCoreDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap-cities.xml': {
-      id: '/sitemap-cities.xml'
-      path: '/sitemap-cities.xml'
-      fullPath: '/sitemap-cities.xml'
-      preLoaderRoute: typeof SitemapCitiesDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/shop': {
-      id: '/shop'
-      path: '/shop'
-      fullPath: '/shop'
-      preLoaderRoute: typeof ShopRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/llms.txt': {
-      id: '/llms.txt'
-      path: '/llms.txt'
-      fullPath: '/llms.txt'
-      preLoaderRoute: typeof LlmsDottxtRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/llms-full.txt': {
@@ -361,32 +312,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LlmsFullDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/llms.txt': {
+      id: '/llms.txt'
+      path: '/llms.txt'
+      fullPath: '/llms.txt'
+      preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/shop/': {
-      id: '/shop/'
-      path: '/'
-      fullPath: '/shop/'
-      preLoaderRoute: typeof ShopIndexRouteImport
-      parentRoute: typeof ShopRoute
-    }
-    '/occasions/': {
-      id: '/occasions/'
-      path: '/occasions'
-      fullPath: '/occasions/'
-      preLoaderRoute: typeof OccasionsIndexRouteImport
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/flower-delivery/': {
-      id: '/flower-delivery/'
-      path: '/flower-delivery'
-      fullPath: '/flower-delivery/'
-      preLoaderRoute: typeof FlowerDeliveryIndexRouteImport
+    '/shop': {
+      id: '/shop'
+      path: '/shop'
+      fullPath: '/shop'
+      preLoaderRoute: typeof ShopRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-cities.xml': {
+      id: '/sitemap-cities.xml'
+      path: '/sitemap-cities.xml'
+      fullPath: '/sitemap-cities.xml'
+      preLoaderRoute: typeof SitemapCitiesDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-core.xml': {
+      id: '/sitemap-core.xml'
+      path: '/sitemap-core.xml'
+      fullPath: '/sitemap-core.xml'
+      preLoaderRoute: typeof SitemapCoreDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-occasions-1.xml': {
+      id: '/sitemap-occasions-1.xml'
+      path: '/sitemap-occasions-1.xml'
+      fullPath: '/sitemap-occasions-1.xml'
+      preLoaderRoute: typeof SitemapOccasions1DotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-occasions-2.xml': {
+      id: '/sitemap-occasions-2.xml'
+      path: '/sitemap-occasions-2.xml'
+      fullPath: '/sitemap-occasions-2.xml'
+      preLoaderRoute: typeof SitemapOccasions2DotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/lead': {
+      id: '/api/lead'
+      path: '/api/lead'
+      fullPath: '/api/lead'
+      preLoaderRoute: typeof ApiLeadRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -396,18 +382,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/shop/$category': {
-      id: '/shop/$category'
-      path: '/$category'
-      fullPath: '/shop/$category'
-      preLoaderRoute: typeof ShopCategoryRouteImport
-      parentRoute: typeof ShopRoute
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/occasions/$occasion': {
-      id: '/occasions/$occasion'
-      path: '/occasions/$occasion'
-      fullPath: '/occasions/$occasion'
-      preLoaderRoute: typeof OccasionsOccasionRouteImport
+    '/flower-delivery/': {
+      id: '/flower-delivery/'
+      path: '/flower-delivery'
+      fullPath: '/flower-delivery/'
+      preLoaderRoute: typeof FlowerDeliveryIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/flower-delivery/$city': {
@@ -417,19 +403,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FlowerDeliveryCityRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/$slug': {
-      id: '/blog/$slug'
-      path: '/blog/$slug'
-      fullPath: '/blog/$slug'
-      preLoaderRoute: typeof BlogSlugRouteImport
+    '/occasions/': {
+      id: '/occasions/'
+      path: '/occasions'
+      fullPath: '/occasions/'
+      preLoaderRoute: typeof OccasionsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/lead': {
-      id: '/api/lead'
-      path: '/api/lead'
-      fullPath: '/api/lead'
-      preLoaderRoute: typeof ApiLeadRouteImport
+    '/occasions/$occasion': {
+      id: '/occasions/$occasion'
+      path: '/occasions/$occasion'
+      fullPath: '/occasions/$occasion'
+      preLoaderRoute: typeof OccasionsOccasionRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/shop/': {
+      id: '/shop/'
+      path: '/'
+      fullPath: '/shop/'
+      preLoaderRoute: typeof ShopIndexRouteImport
+      parentRoute: typeof ShopRoute
+    }
+    '/shop/$category': {
+      id: '/shop/$category'
+      path: '/$category'
+      fullPath: '/shop/$category'
+      preLoaderRoute: typeof ShopCategoryRouteImport
+      parentRoute: typeof ShopRoute
     }
     '/flower-delivery/$city/': {
       id: '/flower-delivery/$city/'
